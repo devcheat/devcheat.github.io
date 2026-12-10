@@ -1,0 +1,15 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Your custom CSS rules go below this line */
+body {
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+.markdown-body h1 {
+  color: #0366d6;
+  border-bottom: 2px solid #0366d6;
+}
