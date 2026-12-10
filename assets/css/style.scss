@@ -4,12 +4,52 @@
 @import "{{ site.theme }}";
 
 /* Your custom CSS rules go below this line */
-body {
-  background-color: #f9f9f9;
-  color: #222;
-}
+ body {
+            font-family: Consolas;
+            background-color: rgb(255, 255, 255);
+            color: rgb(44, 44, 44);
+        }
 
-.markdown-body h1 {
-  color: #0366d6;
-  border-bottom: 2px solid #0366d6;
-}
+        .link,
+        h1 {
+            background-color: transparent;
+            color: rgb(65, 65, 65);
+            margin: 5px;
+            border: 1px solid rgba(255, 255, 255, 0);
+
+            text-shadow: 2px 2px 8px rgb(255, 255, 255);
+            align-items: center;
+            font-style: normal;
+            font-size: 20px;
+            display: flex;
+            transition: 0.53s;
+        }
+
+        .link:hover {
+            color: rgba(40, 40, 40, 0.944);
+            font-weight: bolder;
+            text-shadow: 1px 1px 18px rgb(0, 213, 255);
+            border-radius: 1px 1px;
+            font-size: 25px;
+            background-color: aqua;
+            
+        }
+
+        h1 { font-size: 35px; }
+
+        h2 {
+            font-size: 30px;
+            background-color: rgb(45, 45, 45);
+            padding: 10px;
+            color: aliceblue;
+        }
+        .figcaption { font-size: 20px; }
+        .icon { font-size: 30px; }
+        .bookshelf { background-color: rgba(231, 231, 231, 0); max-width: 1080px; margin: 0 auto;}
+        img { width: 100px; height: 100px; }
+        .icon {transition: 0.53s; }
+        .icon:hover{ transform:rotateZ(30deg); }
+        a:link { text-decoration: none; }
+        a:visited { text-decoration: none; }
+        a:hover { text-decoration: none; }
+        a:active { text-decoration: none; }
