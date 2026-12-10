@@ -1,7 +1,4 @@
 
-**`Devcheat`
-===
-
 ## [**C#**](https://devcheat.github.io/cs/)
 ## [**Design Pattern**](https://devcheat.github.io/designpattern/)
 ## [**JavaScript**](https://devcheat.github.io/js/)
